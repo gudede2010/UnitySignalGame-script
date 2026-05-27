@@ -30,7 +30,7 @@ public class TowerButtonUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     public void OnDrag(PointerEventData eventData)
     {
         // 虚影跟随已在 UIManager.Update 中自动处理，无需额外代码
-        // 但为了保持拖拽期间不报错，可以留空
+        // 但为了保持拖拽期间不报错，留空
     }
 
     public void OnEndDrag(PointerEventData eventData)
